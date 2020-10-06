@@ -1,5 +1,3 @@
-# Releasing a reactiverse project to Maven Central
-
 To simplify releases to Maven Central, Reactiverse projects can use Bintray.
 
 The advantages are:
