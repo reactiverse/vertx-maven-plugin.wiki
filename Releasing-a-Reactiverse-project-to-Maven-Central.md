@@ -33,4 +33,4 @@ Use `mvn deploy` (directly or via the Maven release plugin) to upload the releas
 
 Browse to the project's Bintray repository page and open the _Maven Central_ tab.
 
-Leave the _Close and release repository when done_ option checked and click on the _Sync_ button
+Leave the _Close and release repository when done_ option checked and click on the _Sync_ button.
